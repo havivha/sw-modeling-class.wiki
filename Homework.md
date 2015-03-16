@@ -6,6 +6,7 @@ Submissions are by (private) chat message to instructor (also mention your mate!
 - Add 4 diagrams: Sequence, class, Activity, Component|Deployment
 
 - Format: XMI files in a github repo + Readme
+- **Date**: 26/3 17:15
 
 
 ## Homework2 OCL
