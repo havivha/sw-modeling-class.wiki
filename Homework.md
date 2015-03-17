@@ -13,15 +13,21 @@ Submissions are by (private) chat message to instructor (also mention your mate!
 TBD
 
 ## Final Project (Preliminary)
-### Part A
-- Select a known open source project (git is captured for class demo)
+### Stage 1
+- Select a known open source project (git is already captured for class demo)
+- Review resources (repos, papers, posts)
+- Open a repo for this project and link from course wiki (by PR the README)
+
+### Stage 2
 - Describe the main requirements/features of the product
 - Describe the given documentation
 - Describe major or important designs with UML diagrams and or other modeling means
-- Describe a few challenges for this project (e.g., missing feature, known bugs)
+- Describe a few challenges for this project (e.g., a missing feature, known bugs)
 - Register to talk about it at class
 
-### Part B
+### Stage 3
 - Select Part A of other group
-- Work on an improvement to this class according to the given documents (suggest other models)
+- Review their work
+Work on an improvement to this class according to the given documents (suggest other models)
 - Summarise the ways modeling contributed to your work
+- Summarise the whole project
