@@ -1,9 +1,11 @@
 Submissions are by (private) chat message to instructor (also mention your mate!). Submit a url to hw repository + explanations if needed.
 
 ## Homework1 UML
-- Use-case diagram for an online store (Amazon like)
-- One detailed written use case (Readme or wiki)
-- Add 4 diagrams: Sequence, class, Activity, Component|Deployment
+Modeling an online store (Amazon like), through:
+
+1. One use-case diagram
+2. One detailed written use case (Readme or wiki)
+3. Four diagrams: Sequence, class, Activity, Component|Deployment
 
 - Format: XMI files in a github repo + Readme
 - **Date**: 26/3 17:15
