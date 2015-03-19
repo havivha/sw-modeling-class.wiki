@@ -8,8 +8,7 @@ Modeling an online store (Amazon like), through:
 3. Four diagrams: Sequence, class, Activity, Component|Deployment
 
 - Format: XMI files in a github repo + Readme
-- **Date**: 26/3 17:15
-
+- **Date**: Part 1. 26/3 17:15, Part 2+3. a week after 
 
 ## Homework2 OCL
 TBD
