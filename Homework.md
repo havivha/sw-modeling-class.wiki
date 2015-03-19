@@ -15,7 +15,7 @@ TBD
 
 ## Final Project (Preliminary)
 ### Stage 1
-- Select a known open source project (git is already captured for class demo)
+- Select a known open source project (git is already captured for class demo) [TBD: examples]
 - Review resources (repos, papers, posts)
 - Open a repo for this project and link from course wiki (by PR the README)
 
