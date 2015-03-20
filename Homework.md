@@ -8,14 +8,15 @@ Modeling an online store (Amazon like), through:
 3. Four diagrams: Sequence, class, Activity, Component|Deployment
 
 - Format: XMI files in a github repo + Readme
-- **Date**: Part 1. 26/3 17:15, Part 2+3. a week after 
+- **Submission dates**: Part 1. 26/3 17:15, Part 2+3. a week after 
 
 ## Homework2 OCL
 TBD
 
 ## Final Project (Preliminary)
 ### Stage 1
-- Select a known open source project (git is already captured for class demo) [TBD: examples]
+- Select a known open source project (git is already captured for class demo)
+  - Here are some sources for ideas: [leading github projects](https://github.com/showcases), Book: [The Architecture of Open Source Applications](http://www.aosabook.org/en/index.html), [Hasadna](http://www.hasadna.org.il/projects/) (The Public Knowledge Workshop),...
 - Review resources (repos, papers, posts)
 - Open a repo for this project and link from course wiki (by PR the README)
 
