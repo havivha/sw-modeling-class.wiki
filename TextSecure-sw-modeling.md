@@ -3,7 +3,7 @@
 
 This repository is final project in course jce-il/sw-modeling-class
 
-Selected open source project: TextSecure
+Selected open source project: [TextSecure](https://github.com/WhisperSystems/TextSecure)
 
 # Students
 
