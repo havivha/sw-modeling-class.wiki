@@ -1,0 +1,22 @@
+TextSecure-sw-modeling
+
+
+This repository is final project in course jce-il/sw-modeling-class
+
+Selected open source project: TextSecure
+
+Students
+
+@havivha
+
+@einatsc
+
+Purpose
+
+Describe the main requirements/features of TextSecure 
+
+Describe the given documentation and/or source code
+
+Describe the major or important designs with UML diagrams and or other modeling means
+
+Describe a few challenges for TextSecure (e.g., a missing feature, known bugs)
