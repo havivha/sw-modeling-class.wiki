@@ -11,6 +11,9 @@ Selected open source project: [TextSecure](https://github.com/WhisperSystems/Tex
 
 @einatsc
 
+# Files
+[Open_Whisper_Systems-TextSecure-v1.pptx](https://github.com/havivha/sw-modeling-class/blob/master/project/Open_Whisper_Systems-TextSecure-v1.pptx)
+
 # Purpose
 
 Describe the main requirements/features of TextSecure 
