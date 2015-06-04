@@ -13,6 +13,7 @@ Selected open source project: [TextSecure](https://github.com/WhisperSystems/Tex
 
 # Files
 [Open_Whisper_Systems-TextSecure-v1.pptx](https://github.com/havivha/sw-modeling-class/blob/master/project/Open_Whisper_Systems-TextSecure-v1.pptx)
+
 [Open_Whisper_Systems-TextSecure_v2.pptx](https://github.com/havivha/sw-modeling-class/blob/master/project/Open_Whisper_Systems-TextSecure_v2.pptx)
 
 # Purpose
